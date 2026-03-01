@@ -1,0 +1,392 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LuGyi | Download Page</title>
+    
+    <!-- Fonts & Icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Black+Ops+One&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/mdb-ui-kit/7.1.0/mdb.min.css" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background: #121212;
+            color: #fff;
+            margin: 0;
+            padding: 0;
+            -webkit-user-select: none;
+            -moz-user-select: none;
+            -ms-user-select: none;
+            user-select: none;
+        }
+
+        img {
+            pointer-events: none;
+        }
+
+        .navbar {
+            box-shadow: 0 2px 10px rgba(255, 255, 255, 0.05);
+            background: rgba(20, 20, 20, 0.95) !important;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: rgba(30, 30, 30, 0.9);
+            padding: 60px 15px;
+            text-align: center;
+            border-radius: 12px;
+            margin: 20px auto;
+            max-width: 900px;
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.5);
+        }
+
+        .hero h1 {
+            font-family: 'Black Ops One', cursive;
+            font-size: 2.8rem;
+            color: #fff;
+            margin-bottom: 10px;
+        }
+
+        .hero h4 {
+            font-size: 1.4rem;
+            color: #fff;
+            margin-bottom: 20px;
+        }
+
+        .hero pre {
+            color: #fff;
+            background: rgba(255, 255, 255, 0.1);
+            padding: 10px;
+            border-radius: 8px;
+            display: inline-block;
+        }
+
+        .hero img {
+            margin: 20px 0;
+            border-radius: 12px;
+            max-width: 200px;
+            width: 50%;
+        }
+
+        .hero .btn-download {
+            font-size: 1.2rem;
+            font-weight: bold;
+            border-radius: 12px;
+            padding: 12px 20px;
+            margin-top: 15px;
+            background: #1e88e5;
+            color: #fff;
+            border: none;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        /* Promo Section */
+        .promo {
+            text-align: center;
+            margin: 30px 0;
+        }
+
+        .promo img {
+            width: 100%;
+            max-width: 600px;
+            border-radius: 12px;
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.7);
+        }
+
+        /* VIP Cards */
+        .vip-card {
+            border-radius: 12px;
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.5);
+            padding: 18px;
+            transition: transform .25s ease, box-shadow .25s ease;
+            background: rgba(40, 40, 40, 0.85);
+            color: #fff;
+            position: relative;
+            cursor: pointer;
+        }
+
+        .vip-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 14px 28px rgba(0, 0, 0, 0.8);
+        }
+
+        .price {
+            font-size: 1.6rem;
+            font-weight: 700;
+            margin-top: 5px;
+            color: #fff;
+        }
+
+        .duration {
+            font-size: 1rem;
+            color: #ccc;
+        }
+
+        .buy-btn {
+            border-radius: 10px;
+            margin-top: 10px;
+            background: #1e88e5;
+            color: #fff;
+            border: none;
+        }
+
+        .popular-badge {
+            position: absolute;
+            top: -10px;
+            right: -10px;
+            background: #ff4081;
+            color: white;
+            font-size: 0.8rem;
+            padding: 4px 8px;
+            border-radius: 10px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+        }
+
+        /* VIP Description */
+        #vip .text-muted {
+            color: #ccc !important;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 20px 0;
+            background: #1b1b1b;
+            color: #fff;
+            font-size: 0.9rem;
+        }
+
+        /* Contact Icons */
+        .contact-icon {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+            transition: transform 0.2s;
+        }
+
+        .contact-icon:hover {
+            transform: translateY(-2px);
+        }
+
+        /* Mobile Adjustments */
+        @media(max-width:576px) {
+            .hero h1 { font-size: 2rem; }
+            .hero h4 { font-size: 1.2rem; }
+            .hero img { width: 60%; }
+            .vip-grid .col-6 { flex: 0 0 100%; max-width: 100%; }
+            .vip-card { padding: 15px; }
+            .btn-download { width: 100%; font-size: 1rem; padding: 10px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+            <a class="navbar-brand me-2" href="#">
+                <img width="40" height="40" src="https://szenulkqzclwvudsgnfx.supabase.co/storage/v1/object/public/lugyiapp/img_1764755606630_6y376el.png" alt="Logo" style="border-radius: 50%;">
+            </a>
+            <button data-mdb-collapse-init class="navbar-toggler" type="button" data-mdb-target="#navbarButtonsExample">
+                <i class="fas fa-bars"></i>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarButtonsExample">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <h5 class="px-3" style="margin-top:10px;">LuGyi Application</h5>
+                    </li>
+                </ul>
+                <div class="d-flex align-items-center gap-3">
+                    <a target="_blank" href="https://www.facebook.com/share/16aCfZocrm/"><i class="fab fa-facebook fa-2x text-primary"></i></a>
+                    <a target="_blank" href="https://t.me/iqowoq"><i class="fab fa-telegram fa-2x text-info"></i></a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero / Download Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>LuGyi Application</h1>
+            <h4>အခမဲ့ ဒေါင်းရန် Movie App</h4>
+            <img src="https://szenulkqzclwvudsgnfx.supabase.co/storage/v1/object/public/lugyiapp/img_1764755606630_6y376el.png" alt="App Preview">
+            <br>
+            <pre> file-size : 13 MB 
+ version : 1.6 </pre>
+            <br>
+            <a class="btn btn-download" href="https://lugyiapplication.vercel.app/download" target="_blank">
+                <i class="fas fa-download me-2"></i> Download
+            </a>
+            <p class="mt-3" style="max-width:600px;margin:auto; color:#ccc;">
+                21+ စာတန်းထိုးဇာတ်ကားများအပါဝင် တိုက်ရိုက်ဘောပွဲများ စိတ်ကြိုက်ကြည့်ရှုဖို့ LuGyi Appကို ဒေါင်းယူလိုက်ပါ
+            </p>
+        </div>
+    </section>
+
+    <!-- Promo Image Section -->
+    <section class="promo">
+        <div class="container text-center">
+            <img src="https://szenulkqzclwvudsgnfx.supabase.co/storage/v1/object/public/lugyiapp/img_1764755698447_w04qt7l.jpg" alt="Movie Preview">
+        </div>
+    </section>
+
+    <!-- VIP Section -->
+    <section id="vip" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 style="font-family: 'Black Ops One', system-ui;">Buy VIP Key</h2>
+                <p class="text-muted">VIPတံဆိပ်ပါသော ဇာတ်ကားများ ကြည့်ရူ့ဒေါင်းယူရန်အတွက် VIP key ဝယ်ယူနိုင်ပါတယ်</p>
+                <p class="text-muted">သင်ကြိုက်နှစ်သက်သော Planကို ရွေးချယ်ပြီး ဝယ်ယူရန် ဆက်သွယ်လိုက်ပါ။</p>
+            </div>
+
+            <div class="row vip-grid gx-3 gy-4 justify-content-center">
+                <!-- VIP cards -->
+                <div class="col-6 col-sm-4 col-md-3">
+                    <div class="vip-card text-center">
+                        <div class="duration">1 month</div>
+                        <div class="price">700 Ks</div>
+                        <button class="btn buy-btn w-100" data-duration="1month" data-price="700">Buy</button>
+                    </div>
+                </div>
+                <div class="col-6 col-sm-4 col-md-3">
+                    <div class="vip-card text-center">
+                        <div class="duration">3 months</div>
+                        <div class="price">1,500 Ks</div>
+                        <button class="btn buy-btn w-100" data-duration="3month" data-price="1500">Buy</button>
+                    </div>
+                </div>
+                <div class="col-6 col-sm-4 col-md-3">
+                    <div class="vip-card text-center">
+                        <div class="duration">5 months</div>
+                        <div class="price">2,200 Ks</div>
+                        <button class="btn buy-btn w-100" data-duration="5month" data-price="2200">Buy</button>
+                    </div>
+                </div>
+                <div class="col-6 col-sm-4 col-md-3">
+                    <div class="vip-card text-center">
+                        <div class="duration">8 months</div>
+                        <div class="price">3,700 Ks</div>
+                        <button class="btn buy-btn w-100" data-duration="8month" data-price="3700">Buy</button>
+                    </div>
+                </div>
+                <div class="col-6 col-sm-4 col-md-3">
+                    <div class="vip-card text-center">
+                        <span class="popular-badge">လူကြိုက်အများဆုံး ⭐</span>
+                        <div class="duration">1 year</div>
+                        <div class="price">5,000 Ks</div>
+                        <button class="btn buy-btn w-100" data-duration="1year" data-price="5000">Buy</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row mt-4 justify-content-center">
+                <div class="col-md-8 text-center">
+                    <a href="https://t.me/iqowoq" target="_blank" class="contact-icon me-3">
+                        <i class="fab fa-telegram fa-lg"></i> Telegram
+                    </a>
+                    <a href="viber://chat?number=%2B09688171999" target="_blank" class="contact-icon">
+                        <i class="fab fa-viber fa-lg"></i> Viber
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Payment Accounts Section -->
+    <section class="py-5" id="payment">
+        <div class="container text-center">
+            <h2 style="font-family: 'Black Ops One', system-ui;">Payment Accounts</h2>
+            <div class="row justify-content-center gx-4 gy-4 mt-4">
+                <!-- KPay -->
+                <div class="col-12 col-md-4">
+                    <div class="vip-card text-center" style="background: rgba(30,30,60,0.9);">
+                        <img src="https://szenulkqzclwvudsgnfx.supabase.co/storage/v1/object/public/lugyiapp/img_1764755855839_si4s3so.png" alt="KPay" style="max-width:90px; border-radius:12px;">
+                        <h5 class="mt-3">KPay</h5>
+                        <p>Name: Thein Naing Win</p>
+                        <p>Phone: <span id="kpayNumber" style="cursor:text; font-weight:bold;">09961650283</span> 
+                        <button class="btn btn-sm btn-light ms-2" onclick="copyText('kpayNumber')">Copy</button></p>
+                    </div>
+                </div>
+                <!-- Wave Pay -->
+                <div class="col-12 col-md-4">
+                    <div class="vip-card text-center" style="background: rgba(60,30,30,0.9);">
+                        <img src="https://szenulkqzclwvudsgnfx.supabase.co/storage/v1/object/public/lugyiapp/img_1764755873237_3i9kowh.jpg" alt="WavePay" style="max-width:90px; border-radius:12px;">
+                        <h5 class="mt-3">Wave Pay</h5>
+                        <p>Name: Thein Naing Win</p>
+                        <p>Phone: <span id="waveNumber" style="cursor:text; font-weight:bold;">09688171999</span> 
+                        <button class="btn btn-sm btn-light ms-2" onclick="copyText('waveNumber')">Copy</button></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Buy Modal -->
+    <div class="modal fade" id="buyModal" tabindex="-1" style="color:black;">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">အသေးစိတ်အချက်လက်များ</h5>
+                    <button type="button" class="btn-close" data-mdb-dismiss="modal"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <p>Plan: <strong><span id="modalPlan"></span></strong></p>
+                    <p>Price: <strong><span id="modalPrice"></span> Ks</strong></p>
+                    <hr>
+                    <p id="modalDescription" class="small text-muted"></p>
+                    <hr>
+                    <p>ဝယ်ယူရန် ဆက်သွယ်ပါ:</p>
+                    <div class="d-flex justify-content-center gap-3 mt-3">
+                        <a href="https://t.me/iqowoq" target="_blank" class="btn btn-info"><i class="fab fa-telegram me-2"></i>Telegram</a>
+                        <a href="viber://chat?number=%2B09688171999" target="_blank" class="btn btn-primary" style="background-color: #665CAC;"><i class="fab fa-viber me-2"></i>Viber</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        © 2025 LuGyi App. All Rights Reserved.
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mdb-ui-kit/7.1.0/mdb.umd.min.js"></script>
+    <script>
+        const planDescriptions = {
+            "1month": "၁လ ဝယ်ယူသူဆိုရင် တင်ထားသမျှ Movie အစုံနဲ့ တိုက်ရိုက်ဘောပွဲများကို ရက် ၃၀ + အပို ၅ ရက် စုစုပေါင်း ၃၅ ရက်ကြည့်ခွင့် ရရှိမည်။",
+            "3month": "၃လ ဝယ်ယူသူဆိုရင် Movie အစုံနဲ့ တိုက်ရိုက်ဘောပွဲများကို ရက် ၉၀ + အပို ၂၀ ရက် စုစုပေါင်း ၁၁၀ ရက်ကြည့်ခွင့် ရရှိမည်။",
+            "5month": "၅လ ဝယ်ယူသူဆိုရင် Movie အစုံနဲ့ တိုက်ရိုက်ဘောပွဲများကို ရက် ၁၅၀ + အပို ၃၅ ရက် စုစုပေါင်း ၁၈၅ ရက်ကြည့်ခွင့် ရရှိမည်။",
+            "8month": "၈လ ဝယ်ယူသူဆိုရင် Movie အစုံနဲ့ တိုက်ရိုက်ဘောပွဲများကို ရက် ၂၄၀ + အပို ၅၅ ရက် စုစုပေါင်း ၂၉၅ ရက်ကြည့်ခွင့် ရရှိမည်။",
+            "1year": "၁နှစ် ဝယ်ယူသူဆိုရင် Movie အစုံနဲ့ တိုက်ရိုက်ဘောပွဲများကို ရက် ၃၆၅ + အပို ၈၀ ရက် စုစုပေါင်း ၄၄၅ ရက်ကြည့်ခွင့် ရရှိမည်။"
+        };
+
+        document.querySelectorAll('.buy-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const plan = btn.getAttribute('data-duration');
+                const price = btn.getAttribute('data-price');
+                document.getElementById('modalPlan').innerText = plan;
+                document.getElementById('modalPrice').innerText = price;
+                document.getElementById('modalDescription').innerText = planDescriptions[plan] || '';
+                new mdb.Modal(document.getElementById('buyModal')).show();
+            });
+        });
+
+        // Copy phone number function
+        function copyText(id) {
+            const text = document.getElementById(id).innerText;
+            navigator.clipboard.writeText(text).then(() => {
+                alert('Copied: ' + text);
+            }).catch(err => {
+                alert('Copy failed');
+            });
+        }
+    </script>
+</body>
+</html>
